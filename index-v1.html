@@ -1,0 +1,610 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>REYAL creator brief</title>
+<meta name="claude:search" content="A UGC creator brief and playbook for a men's performance skincare brand. Creators read a video framework, hook ideas by type, formats, product angles, claims rules and filming specs, with a resources tab on audiences, products and customer language. Black and white layout with a phone-frame illustration, like an influencer brief or creator guidelines page.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0c0c0c);--ink:light-dark(#0c0c0c,#f2f2f2);--mut:light-dark(#5b5b5b,#a3a3a3);
+--soft:light-dark(#f2f2f0,#171717);--line:light-dark(#dcdcd8,#2a2a2a);--red:light-dark(#d9321f,#ff5a44);--ok:light-dark(#0c0c0c,#f2f2f2)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:120px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Archivo,Inter,sans-serif;line-height:1.05;margin:0}
+h1{font-size:clamp(36px,6vw,64px);font-weight:900;letter-spacing:-.02em}
+h2{font-size:clamp(28px,3.6vw,42px);font-weight:800;letter-spacing:-.01em;margin-bottom:12px}
+h3{font-size:20px;font-weight:800;margin-bottom:6px}
+p{margin:0 0 12px;max-width:68ch}
+a{color:inherit}
+.band{padding-block:clamp(32px,5vw,72px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.in{max-width:1240px;margin:0 auto}
+.lede{font-size:18px;color:var(--mut);max-width:62ch}
+.mut{color:var(--mut)}
+.small{font-size:14px;color:var(--mut)}
+
+/* top bar */
+header{position:sticky;top:0;z-index:5;background:#0c0c0c;color:#fff;border-bottom:1px solid #222}
+.bar{display:flex;align-items:center;gap:20px;max-width:1240px;margin:0 auto;padding:10px max(5vw,16px);flex-wrap:wrap}
+.logo{font:900 22px/1 Archivo,sans-serif;letter-spacing:.06em}
+.logo span{font-weight:500;letter-spacing:0;color:#9a9a9a;margin-left:8px;font-size:15px}
+.tabs{display:flex;gap:6px;margin-left:auto}
+.tabs a{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:999px;text-decoration:none;font-weight:600;color:#cfcfcf}
+.tabs a[aria-current=page]{background:#fff;color:#0c0c0c}
+.tabs a:focus-visible,button:focus-visible,label:focus-within{outline:2px solid var(--red);outline-offset:2px}
+.sub{background:var(--bg);border-bottom:1px solid var(--line)}
+.sub .scroll{display:flex;gap:4px;max-width:1240px;margin:0 auto;padding:6px max(5vw,16px)}
+.sub a{padding:10px 12px;font-size:14px;font-weight:600;text-decoration:none;color:var(--mut);white-space:nowrap;border-radius:8px}
+.sub a:hover{color:var(--ink);background:var(--soft)}
+
+/* hero */
+.hero{background:#0c0c0c;color:#fff}
+.hero .in{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero .lede{color:#b8b8b8}
+.hero .meta{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:22px;font-size:14px;color:#9a9a9a}
+.hero .meta b{color:#fff;font-weight:600}
+.hero svg{width:100%;height:auto;max-height:560px;display:block}
+.tl{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;margin-top:28px;max-width:560px}
+.tl div{border-top:3px solid #fff;padding-top:8px;font-size:13px;color:#b8b8b8}
+.tl div b{display:block;color:#fff;font-size:15px}
+.tl div:first-child{border-color:var(--red)}
+@media(max-width:820px){.hero .in{grid-template-columns:minmax(0,1fr)}.hero svg{max-height:380px}}
+
+/* grids & cards */
+.g2,.g3,.g4{display:grid;gap:16px}
+.g2{grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr))}
+.g3{grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))}
+.g4{grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr))}
+.card{background:var(--soft);border-radius:14px;padding:20px}
+.card p:last-child{margin-bottom:0}
+.alt{background:var(--soft)}
+.alt .card{background:var(--bg)}
+blockquote{margin:8px 0;padding:10px 14px;border-left:3px solid var(--ink);background:var(--bg);border-radius:0 8px 8px 0;font-weight:500}
+.alt blockquote{background:var(--soft)}
+.tag{display:inline-block;font-size:13px;font-weight:600;padding:3px 10px;border-radius:999px;background:var(--ink);color:var(--bg);margin:0 6px 8px 0}
+.tag.o{background:transparent;color:var(--ink);border:1px solid var(--line)}
+ul{padding-left:20px;margin:0 0 12px}li{margin-bottom:6px}
+
+/* qualities */
+.q{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:0 32px;margin-top:20px}
+.q div{border-top:1px solid var(--line);padding:14px 0}
+.q b{display:block;font-family:Archivo,sans-serif;font-size:18px;font-weight:800;margin-bottom:2px}
+
+/* framework */
+.steps{display:grid;gap:12px;margin-top:20px}
+.step{display:grid;grid-template-columns:150px minmax(0,1fr) minmax(0,1fr);gap:20px;padding:20px;border-radius:14px;background:var(--soft)}
+.step .t{font-family:Archivo,sans-serif;font-weight:800;font-size:20px;line-height:1.1}
+.step .t small{display:block;font:500 13px Inter,sans-serif;color:var(--mut);margin-top:6px}
+.step blockquote{margin-top:0}
+@media(max-width:760px){.step{grid-template-columns:minmax(0,1fr);gap:8px}}
+
+/* choose */
+.pick{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:16px;margin-top:20px}
+.pick .card{display:flex;flex-direction:column;gap:6px;background:#0c0c0c;color:#fff}
+.pick .num{font:700 14px Archivo,sans-serif;color:#9a9a9a}
+.pick h3{font-size:24px}
+.pick p{color:#c9c9c9}
+.pick .who{font-size:14px;color:#9a9a9a;margin-top:auto;padding-top:10px;border-top:1px solid #2a2a2a}
+
+/* hooks */
+.hooks{columns:3 300px;column-gap:16px;margin-top:20px}
+.hk{break-inside:avoid;margin-bottom:16px}
+.hk ul{list-style:none;padding:0;margin:8px 0 0}
+.hk li{padding:10px 12px;background:var(--bg);border-radius:8px;margin-bottom:6px;font-weight:500}
+.hk li i{display:block;font-style:normal;font-weight:400;font-size:13px;color:var(--mut);margin-top:2px}
+
+/* formats */
+.fmt{margin-top:20px;border-top:2px solid var(--ink)}
+.fmt .row{display:grid;grid-template-columns:200px repeat(4,minmax(0,1fr));gap:14px;padding:16px 0;border-bottom:1px solid var(--line);font-size:15px}
+.fmt .row.h{font-size:13px;color:var(--mut);font-weight:600;padding:10px 0}
+.fmt .row b{font-family:Archivo,sans-serif;font-size:18px;display:block}
+.fmt .row b+span{font-size:13px;color:var(--mut)}
+@media(max-width:860px){.fmt .row{grid-template-columns:minmax(0,1fr)}.fmt .row.h{display:none}.fmt .row>div[data-l]::before{content:attr(data-l);display:block;font-size:12px;color:var(--mut);font-weight:600}}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.chips span{padding:8px 14px;border:1px solid var(--line);border-radius:999px;font-size:14px}
+.chips span b{margin-right:4px}
+
+/* say / dont */
+.sd{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:16px;margin-top:20px}
+.sd .card ul{list-style:none;padding:0}
+.sd li{padding:10px 0 10px 30px;border-top:1px solid var(--line);position:relative;margin:0}
+.sd li::before{position:absolute;left:0;top:9px;font-weight:800;font-family:Archivo,sans-serif}
+.yes li::before{content:"✓"}
+.no h3{color:var(--red)}
+.no li::before{content:"✕";color:var(--red)}
+.rule{margin-top:16px;padding:16px 20px;border-radius:14px;background:#0c0c0c;color:#fff}
+.rule p{margin:0}
+
+/* checklist */
+.check{display:grid;gap:10px;margin-top:20px;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr))}
+.check label{display:grid;grid-template-columns:28px minmax(0,1fr);gap:12px;padding:16px;border-radius:14px;background:var(--soft);cursor:pointer;min-height:44px}
+.check input{width:22px;height:22px;margin:2px 0 0;accent-color:#0c0c0c}
+.check b{display:block}
+.check span{font-size:15px;color:var(--mut)}
+.check label:has(input:checked){opacity:.55}
+.prog{font-weight:600;margin-top:14px}
+button{font:600 15px Inter,sans-serif;min-height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+
+/* deliver */
+.deliv{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:0;border-top:2px solid var(--ink);margin-top:20px}
+.deliv div{padding:16px 16px 16px 0;border-bottom:1px solid var(--line)}
+.deliv b{display:block;font-family:Archivo,sans-serif;font-size:28px;font-weight:900;line-height:1.1}
+
+/* resources */
+.persona h3{display:flex;justify-content:space-between;gap:10px;align-items:baseline;flex-wrap:wrap}
+.persona h3 span{font:500 13px Inter,sans-serif;color:var(--mut)}
+.persona dl{margin:8px 0 0;display:grid;grid-template-columns:90px minmax(0,1fr);gap:6px 10px;font-size:15px}
+.persona dt{color:var(--mut);font-size:13px;padding-top:2px}
+.persona dd{margin:0}
+.bad li{color:var(--mut);text-decoration:line-through;text-decoration-color:var(--red)}
+.prod{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:24px;padding:24px;border-radius:16px;background:var(--soft);margin-top:16px}
+.prod .hd .num{font:800 15px Archivo,sans-serif;color:var(--mut)}
+.prod .hd h3{font-size:28px;margin:4px 0 8px}
+.prod .usp{font-family:Archivo,sans-serif;font-weight:800;font-size:20px;line-height:1.2;margin:10px 0}
+.ladder{display:grid;gap:8px}
+.ladder .r{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;padding:12px;background:var(--bg);border-radius:10px;font-size:15px}
+.ladder .r.h{background:none;padding:0 12px;font-size:12px;color:var(--mut);font-weight:600}
+.ladder .r div:nth-child(2){font-weight:600}
+.watch{font-size:14px;margin-top:10px;color:var(--red);font-weight:600}
+@media(max-width:760px){.prod{grid-template-columns:minmax(0,1fr)}.ladder .r{grid-template-columns:minmax(0,1fr)}.ladder .r.h{display:none}}
+.words{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:16px;margin-top:20px}
+.words .card div{display:flex;flex-wrap:wrap;gap:6px}
+.words .card div span{padding:6px 10px;background:var(--bg);border-radius:8px;font-size:14px}
+.obj{margin-top:20px;border-top:2px solid var(--ink)}
+.obj .r{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px;padding:14px 0;border-bottom:1px solid var(--line)}
+.obj .r div:first-child{font-weight:600}
+@media(max-width:600px){.obj .r{grid-template-columns:minmax(0,1fr);gap:4px}}
+.quotes{columns:3 280px;column-gap:16px;margin-top:20px}
+.quotes figure{break-inside:avoid;margin:0 0 16px;padding:18px;border-radius:14px;background:var(--soft)}
+.quotes blockquote{border:0;padding:0;margin:0 0 8px;background:none;font-size:17px}
+.quotes figcaption{font-size:13px;color:var(--mut)}
+.offers{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:16px;margin-top:20px}
+.offers div{padding:20px;border-radius:14px;background:#0c0c0c;color:#fff}
+.offers b{display:block;font:900 30px/1.05 Archivo,sans-serif;margin-bottom:6px}
+.offers span{color:#c9c9c9;font-size:15px}
+
+footer{background:#0c0c0c;color:#9a9a9a;font-size:14px}
+footer .in{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="bar">
+    <div class="logo">REYAL<span>Creator brief</span></div>
+    <nav class="tabs" aria-label="Brief sections">
+      <a href="#brief" id="t-brief">The brief</a>
+      <a href="#resources" id="t-res">Creator resources</a>
+    </nav>
+  </div>
+</header>
+
+<!-- ================= THE BRIEF ================= -->
+<main id="v-brief">
+  <nav class="sub" aria-label="On this page"><div class="scroll">
+    <a href="#brief">Overview</a><a href="#b-sell">What sells</a><a href="#b-frame">Framework</a><a href="#b-pick">Pick a product</a><a href="#b-hooks">Hooks</a><a href="#b-formats">Formats</a><a href="#b-claims">Claims</a><a href="#b-film">Filming</a><a href="#b-send">Deliver</a>
+  </div></nav>
+
+  <section class="band hero" id="b-top">
+    <div class="in">
+      <div>
+        <h1>Make the video he'd send to his group chat.</h1>
+        <p class="lede" style="margin-top:18px">REYAL makes simple skincare, eye patches and body wash for men, made in Canada. Your job: name one real problem, show how fast REYAL fixes it, and say it in your own words. Plan the video yourself. Everything you need is on this page, and the extra detail lives in Creator resources.</p>
+        <div class="tl" aria-label="Video timeline">
+          <div><b>0–3 s</b>Hook</div><div><b>3–10 s</b>The problem</div><div><b>10–20 s</b>REYAL in use</div><div><b>20–30 s</b>How it feels + offer</div>
+        </div>
+        <div class="meta"><span><b>Length</b> about 30 s</span><span><b>Format</b> 9:16 vertical</span><span><b>Market</b> Canada</span><span><b>Brief</b> December 2026</span></div>
+      </div>
+      <svg viewBox="0 0 420 520" role="img" aria-label="A phone filming a REYAL video: the three numbered bottles and black eye patches, with the hook headline at the top">
+        <defs>
+          <linearGradient id="sc" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2b2b2b"/><stop offset="1" stop-color="#151515"/></linearGradient>
+          <linearGradient id="tile" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3a3a3a"/><stop offset="1" stop-color="#262626"/></linearGradient>
+          <clipPath id="scr"><rect x="102" y="28" width="216" height="452" rx="26"/></clipPath>
+        </defs>
+        <!-- floor shadow -->
+        <ellipse cx="210" cy="505" rx="150" ry="10" fill="#000" opacity=".5"/>
+        <!-- phone body -->
+        <rect x="90" y="14" width="240" height="480" rx="38" fill="#e9e9e9"/>
+        <rect x="94" y="18" width="232" height="472" rx="35" fill="#111"/>
+        <rect x="102" y="28" width="216" height="452" rx="26" fill="url(#sc)"/>
+        <g clip-path="url(#scr)">
+          <!-- shower tiles -->
+          <g fill="url(#tile)" stroke="#1c1c1c" stroke-width="3">
+            <rect x="96" y="20" width="58" height="58"/><rect x="154" y="20" width="58" height="58"/><rect x="212" y="20" width="58" height="58"/><rect x="270" y="20" width="58" height="58"/>
+            <rect x="96" y="78" width="58" height="58"/><rect x="154" y="78" width="58" height="58"/><rect x="212" y="78" width="58" height="58"/><rect x="270" y="78" width="58" height="58"/>
+            <rect x="96" y="136" width="58" height="58"/><rect x="154" y="136" width="58" height="58"/><rect x="212" y="136" width="58" height="58"/><rect x="270" y="136" width="58" height="58"/>
+            <rect x="96" y="194" width="58" height="58"/><rect x="154" y="194" width="58" height="58"/><rect x="212" y="194" width="58" height="58"/><rect x="270" y="194" width="58" height="58"/>
+            <rect x="96" y="252" width="58" height="58"/><rect x="154" y="252" width="58" height="58"/><rect x="212" y="252" width="58" height="58"/><rect x="270" y="252" width="58" height="58"/>
+          </g>
+          <!-- shelf -->
+          <rect x="96" y="352" width="232" height="14" fill="#d8d8d8"/>
+          <rect x="96" y="366" width="232" height="130" fill="#1a1a1a"/>
+          <!-- 001 face wash: white tube -->
+          <path d="M128 352 L132 268 Q132 260 140 260 L162 260 Q170 260 170 268 L174 352 Z" fill="#f4f4f4"/>
+          <path d="M160 262 L166 262 Q170 262 170 268 L174 352 L164 352 Z" fill="#cfcfcf"/>
+          <rect x="137" y="244" width="28" height="18" rx="3" fill="#0c0c0c"/>
+          <text x="151" y="300" fill="#0c0c0c" font-family="Archivo,sans-serif" font-weight="900" font-size="11" text-anchor="middle">REYAL</text>
+          <text x="151" y="318" fill="#0c0c0c" font-family="Archivo,sans-serif" font-weight="700" font-size="10" text-anchor="middle">[001]</text>
+          <!-- 002 serum: black bottle -->
+          <rect x="186" y="282" width="44" height="70" rx="6" fill="#050505" stroke="#3a3a3a"/>
+          <rect x="222" y="284" width="7" height="66" rx="3" fill="#2c2c2c"/>
+          <rect x="199" y="262" width="18" height="20" rx="2" fill="#e9e9e9"/>
+          <rect x="203" y="248" width="10" height="16" rx="4" fill="#0c0c0c" stroke="#3a3a3a"/>
+          <text x="208" y="314" fill="#fff" font-family="Archivo,sans-serif" font-weight="900" font-size="10" text-anchor="middle">REYAL</text>
+          <text x="208" y="330" fill="#bbb" font-family="Archivo,sans-serif" font-weight="700" font-size="9" text-anchor="middle">[002]</text>
+          <!-- 003 moisturizer: white tube -->
+          <path d="M244 352 L247 286 Q247 280 253 280 L275 280 Q281 280 281 286 L284 352 Z" fill="#f4f4f4"/>
+          <path d="M272 282 L275 282 Q281 282 281 288 L284 352 L276 352 Z" fill="#cfcfcf"/>
+          <rect x="252" y="266" width="24" height="15" rx="3" fill="#0c0c0c"/>
+          <text x="264" y="314" fill="#0c0c0c" font-family="Archivo,sans-serif" font-weight="900" font-size="10" text-anchor="middle">REYAL</text>
+          <text x="264" y="330" fill="#0c0c0c" font-family="Archivo,sans-serif" font-weight="700" font-size="9" text-anchor="middle">[003]</text>
+          <!-- eye patches pair on shelf front -->
+          <path d="M142 390 Q160 376 186 388 Q178 404 156 404 Q140 402 142 390Z" fill="#050505" stroke="#444"/>
+          <path d="M282 390 Q264 376 238 388 Q246 404 268 404 Q284 402 282 390Z" fill="#050505" stroke="#444"/>
+          <path d="M150 388 Q162 381 176 386" stroke="#5a5a5a" stroke-width="2" fill="none"/>
+          <path d="M274 388 Q262 381 248 386" stroke="#5a5a5a" stroke-width="2" fill="none"/>
+          <!-- hook headline -->
+          <rect x="118" y="70" width="184" height="54" rx="10" fill="#fff"/>
+          <text x="210" y="92" fill="#0c0c0c" font-family="Inter,sans-serif" font-weight="700" font-size="15" text-anchor="middle">Still got those</text>
+          <text x="210" y="112" fill="#0c0c0c" font-family="Inter,sans-serif" font-weight="700" font-size="15" text-anchor="middle">eye bags?</text>
+          <!-- caption -->
+          <text x="210" y="440" fill="#fff" font-family="Inter,sans-serif" font-weight="600" font-size="12" text-anchor="middle">15 minutes. Coffee's still brewing.</text>
+          <!-- progress -->
+          <rect x="116" y="464" width="188" height="4" rx="2" fill="#444"/>
+          <rect x="116" y="464" width="30" height="4" rx="2" fill="#ff5a44"/>
+          <!-- rec dot -->
+          <circle cx="126" cy="46" r="5" fill="#ff5a44"/>
+          <text x="136" y="50" fill="#fff" font-family="Inter,sans-serif" font-size="11" font-weight="600">0:03</text>
+        </g>
+        <rect x="180" y="22" width="60" height="8" rx="4" fill="#000"/>
+      </svg>
+    </div>
+  </section>
+
+  <section class="band" id="b-sell">
+    <div class="in">
+      <h2>Videos that sell feel like a friend talking, not an ad.</h2>
+      <p class="lede">REYAL's customers are guys who think skincare is complicated or "not for them." Your video wins when it makes it look easy and real.</p>
+      <div class="q" id="qual"></div>
+    </div>
+  </section>
+
+  <section class="band alt" id="b-frame">
+    <div class="in">
+      <h2>A 30-second shape you can follow, or ignore.</h2>
+      <p class="lede">This is one way to build the video. Change the order, cut steps, say it your way. Just keep the hook in the first 3 seconds and pay it off before the end.</p>
+      <div class="steps" id="steps"></div>
+    </div>
+  </section>
+
+  <section class="band" id="b-pick">
+    <div class="in">
+      <h2>Pick one product and one problem. Not all of them.</h2>
+      <p class="lede">Choose the one that's most true for you. One clear problem beats a tour of the range. Your assigned brief may already name the product.</p>
+      <div class="pick" id="pick"></div>
+    </div>
+  </section>
+
+  <section class="band alt" id="b-hooks">
+    <div class="in">
+      <h2>Hooks: pick a type, then say it like you'd say it.</h2>
+      <p class="lede">The first 3 seconds decide everything. Pick a hook type below and put it in your own words. Name one exact moment he'd recognise: the 9am call, the 3am baby, the gym-wall soap. These are starting points, not proven winners, except where marked.</p>
+      <div class="hooks" id="hooks"></div>
+    </div>
+  </section>
+
+  <section class="band" id="b-formats">
+    <div class="in">
+      <h2>Six ways to tell it. Mix them if you like.</h2>
+      <p class="lede">Each one is about 30 seconds in 9:16. The right-hand column says who it suits best.</p>
+      <div class="fmt" id="fmt"></div>
+      <h3 style="margin-top:28px">Other formats that work</h3>
+      <div class="chips" id="chips"></div>
+    </div>
+  </section>
+
+  <section class="band alt" id="b-claims">
+    <div class="in">
+      <h2>Read before filming: what you can and can't say.</h2>
+      <p class="lede">These rules cover what you say, what's on screen, your caption and what you show. If a line isn't on the left, check with us before you film it.</p>
+      <div class="sd">
+        <div class="card yes"><h3>Say this</h3><ul id="say"></ul></div>
+        <div class="card no"><h3>Don't say this</h3><ul id="dont"></ul></div>
+      </div>
+      <div class="rule"><p><b>Only say what really happened.</b> Don't invent results, compliments, reviews or a backstory. If someone asked about your cologne, great, say it. If they didn't, don't. And always disclose: say it's a paid or gifted partnership in the video, and put #ad or the platform's paid-partnership label on the caption.</p></div>
+    </div>
+  </section>
+
+  <section class="band" id="b-film">
+    <div class="in">
+      <h2>Before you hit record.</h2>
+      <p class="lede">Tick these off as you go. Your ticks stay on this device.</p>
+      <div class="check" id="check"></div>
+      <div style="display:flex;gap:14px;align-items:center;flex-wrap:wrap"><p class="prog" id="prog"></p><button type="button" id="reset">Clear ticks</button></div>
+    </div>
+  </section>
+
+  <section class="band alt" id="b-send">
+    <div class="in">
+      <h2>What to send back.</h2>
+      <p class="lede">Your assigned brief sets the number of videos, the deadline, the offer, the link and where to upload. Each video you deliver should include:</p>
+      <div class="deliv">
+        <div><b>3 hooks</b>Film three different hook types for the same video, so we can test which opens best.</div>
+        <div><b>1 clean cut</b>No music, captions, filters or watermarks. We edit and caption it ourselves.</div>
+        <div><b>1 posted cut</b>Your version, captioned and with disclosure, if your agreement includes posting.</div>
+        <div><b>Raw clips</b>The product shots and B-roll, if your agreement asks for them.</div>
+      </div>
+      <p class="small" style="margin-top:16px">Submit for review through the channel named in your brief before anything goes live. We'll come back with any claim fixes before you post.</p>
+    </div>
+  </section>
+</main>
+
+<!-- ================= RESOURCES ================= -->
+<main id="v-res" hidden>
+  <nav class="sub" aria-label="Resources sections"><div class="scroll">
+    <a href="#resources">Who he is</a><a href="#r-problem">Problem first</a><a href="#r-products">The products</a><a href="#r-words">His words</a><a href="#r-objections">Objections</a><a href="#r-customers">Customers say</a><a href="#r-offers">Offers</a>
+  </div></nav>
+
+  <section class="band hero">
+    <div class="in" style="grid-template-columns:minmax(0,1fr)">
+      <div>
+        <h1>Creator resources</h1>
+        <p class="lede" style="margin-top:14px">Use what helps. Who you're talking to, what each product actually does, the words real customers use, and the offers. Filming rules are in The brief.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="r-who">
+    <div class="in">
+      <h2>Who you're talking to.</h2>
+      <p class="lede">Almost every buyer is a man; women buy REYAL as a gift. His biggest worry isn't price, it's effort: skincare feels complicated or "not for him." Talk to one of these guys, not to everyone.</p>
+      <div class="g3" id="personas" style="margin-top:20px"></div>
+    </div>
+  </section>
+
+  <section class="band alt" id="r-problem">
+    <div class="in">
+      <h2>Problem first. REYAL second.</h2>
+      <p class="lede">Most people watching don't know REYAL yet, but they know their own tired eyes and tight skin. Open on the problem. The product comes after you've earned the next ten seconds.</p>
+      <div class="g2" style="margin-top:20px">
+        <div class="card"><h3>Open like this</h3><ul id="goodOpen"></ul></div>
+        <div class="card bad"><h3>Not like this</h3><ul id="badOpen"></ul></div>
+      </div>
+      <div class="rule"><p><b>Name it, don't shame it.</b> An ad that made guys feel bad about their face was our worst performer. Say "still got those eye bags?", not "you look terrible." The exception to problem-first: if your audience already knows REYAL, leading with the product is fine.</p></div>
+    </div>
+  </section>
+
+  <section class="band" id="r-products">
+    <div class="in">
+      <h2>What each product does, and why it matters to him.</h2>
+      <p class="lede">Read across each row: what it is, what it does for him, how that feels. The feeling is usually your best line. Every claim here is approved; the red line is the one to stay away from.</p>
+      <div id="prods"></div>
+    </div>
+  </section>
+
+  <section class="band alt" id="r-words">
+    <div class="in">
+      <h2>His words, from real reviews and forums.</h2>
+      <p class="lede">Borrow these. They sound like a guy talking, because they are.</p>
+      <div class="words" id="words"></div>
+    </div>
+  </section>
+
+  <section class="band" id="r-objections">
+    <div class="in">
+      <h2>What makes him hesitate, and how to answer it.</h2>
+      <div class="obj" id="obj"></div>
+    </div>
+  </section>
+
+  <section class="band alt" id="r-customers">
+    <div class="in">
+      <h2>What paying customers say.</h2>
+      <p class="lede">For inspiration and tone only. Don't read these out as your own experience, and don't show them as reviews in your video.</p>
+      <div class="quotes" id="quotes"></div>
+    </div>
+  </section>
+
+  <section class="band" id="r-offers">
+    <div class="in">
+      <h2>The offers you can mention.</h2>
+      <p class="lede">Use the exact offer and link from your assigned brief. These are the standing offers as of December 2026; sale offers change, so never promise a discount that isn't in your brief.</p>
+      <div class="offers" id="offers"></div>
+    </div>
+  </section>
+</main>
+
+<footer class="band" style="padding-block:28px">
+  <div class="in"><span>REYAL creator brief · December 2026</span><span>Your assigned brief sets deliverables, deadline, offer and upload destination.</span></div>
+</footer>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+const qual=[
+['Stop the scroll','Open on a face, a moment or a line he recognises. No intro, no "hey guys."'],
+['Keep him watching','Open a loop early: "here\'s what I do while the coffee brews." Pay it off later.'],
+['Pay it off','Whatever the hook promised, show it before the end.'],
+['Don\'t feel like an ad','Film where you actually get ready: the bathroom, the gym, the car.'],
+['Feel real','Your own skin, your own routine, your own words. Unpolished is fine.'],
+['Look easy','The whole point of REYAL is that it takes seconds. Let the clock prove it.'],
+['Have energy','Talk like you\'re telling a friend, not reading a script.'],
+['Teach one thing','Why bar soap leaves skin tight. Why the bottles are numbered. One idea.'],
+['Make him feel something','Relief, a laugh, a bit of pride in his shelf.']];
+$('qual').innerHTML=qual.map(q=>`<div><b>${q[0]}</b>${q[1]}</div>`).join('');
+
+const steps=[
+['Hook','0–3 s','Grab attention with one recognisable moment or a bold line. Film it three ways.','“If you shower at the gym with the wall soap, watch this.”'],
+['Open a loop','3–5 s','Tell him why to keep watching.','“This is the whole thing. It takes less time than my coffee.”'],
+['The problem','5–10 s','Show it, don\'t just say it: tight skin after the shower, puffy eyes in the mirror, the bottle of 3-in-1.','“If your face feels tight after you shower, that\'s not clean. That\'s dry.”'],
+['Make it sting a little','10–13 s','How it feels and what it costs him, without shaming. No medical talk.','“My manager asked if I was okay. I\'d slept fine.”'],
+['The real reason','13–17 s','Reframe it: the problem isn\'t him, it\'s what he\'s using or skipping.','“It\'s not that skincare doesn\'t work for guys. It\'s that nobody wants ten steps.”'],
+['REYAL in use','17–25 s','Show the product working: 001 → 002 → 003, or patches on while the kettle boils. Name the key ingredient with its approved benefit.','“Three bottles, numbered. Ninety seconds. I can\'t mess it up.”'],
+['Call to action','25–30 s','Use the offer and link from your brief, word for word. Add the 30-day returns if it fits.','“First order\'s 15% off, and if you hate it, send it back. Even opened.”']];
+$('steps').innerHTML=steps.map(s=>`<div class="step"><div class="t">${s[0]}<small>${s[1]}</small></div><div>${s[2]}</div><blockquote>${s[3]}</blockquote></div>`).join('');
+
+const pick=[
+['[001] [002] [003]','Essential Skincare Kit','No routine, or a routine he can\'t stick to. Bar soap on his face. Tight, dry skin in a Canadian winter.','The whole routine in three numbered bottles: 90 seconds, no guessing.','Training Guy · Trades Guy · No-Fuss Professional · Winter Guy'],
+['Eye patches','Recovery Eye Patches','Tired-looking, puffy eyes after short nights, early alarms, screens or a new baby.','15 minutes to look like you slept.','New Dad · Screen Grinder · No-Fuss Professional · Skeptic'],
+['Body wash','Cleansing Body Wash','3-in-1 drugstore wash. Still smelling like the gym. A scent that\'s gone by 9am.','A real scent and a cooling finish. Made in Canada.','Training Guy · Scent Guy · Early Riser'],
+['For him','The gift','She\'s tired of buying socks. He keeps using her moisturizer, in the wrong order.','A routine he\'ll actually use, and can\'t get wrong.','Partner Buyer (women buying for him)']];
+$('pick').innerHTML=pick.map(p=>`<div class="card"><span class="num">${p[0]}</span><h3>${p[1]}</h3><p>${p[2]}</p><p style="color:#fff;font-weight:600">${p[3]}</p><div class="who">${p[4]}</div></div>`).join('');
+
+const hooks=[
+['Problem callout','Name the pain he already feels.',[['Still got those eye bags?','Proven: our best-performing static hook'],['Twelve hours on a laptop and my eyes look like this.'],['Showered. Still smell like the gym?']]],
+['Situation','Drop him into a moment he knows.',[['Baby\'s up at 3, meeting at 9. Here\'s my trick.'],['Red-eye from Vancouver, meeting in Toronto at 9.'],['Interview tomorrow. Here\'s my night-before routine.']]],
+['Confession','Admit what you used to do.',[['I was washing my face with the same soap I use on the job site.'],['I turned 31 and my skin stopped bouncing back.']]],
+['Story','Start mid-story.',[['My manager asked if I was okay. I\'d slept fine.'],['My boyfriend kept using my moisturizer, so I got him his own.','Partner creators']]],
+['Myth / reframe','Say the thing he believes is wrong.',[['If your face feels tight after you shower, that\'s not clean. That\'s dry.'],['You recover your legs. Why not your face?']]],
+['Contrarian','Go against what he expects.',[['I don\'t believe in eye cream. Here\'s why I use these instead.'],['I wanted the cold-plunge feeling without the cold plunge.']]],
+['Honest skeptic','Earn trust by doubting first.',[['I\'ve tried every eye patch. Here\'s honestly what these do.'],['I didn\'t think these would do anything.']]],
+['Routine / POV','Show the routine as it happens.',[['This is what I do while my coffee brews.'],['POV: you\'ve been on calls since 7.'],['5:30 alarm. This is the part that makes it bearable.']]],
+['Identity','Who he is, or wants to be.',[['Everything in my bathroom is made in Canada now.'],['My dad washed his face with dish soap. I\'m not doing that.']]],
+['Challenge','Give him something to try.',[['Smell your shoulder at lunch. If it smells like nothing, this is for you.']]],
+['Visual stunt','No words needed for the first second.',[['[Holds up a bar of soap] This is what I used.'],['[Black patches on, deadpan, pouring coffee]'],['[Three numbered bottles lined up, tapped 1, 2, 3]']]]];
+$('hooks').innerHTML=hooks.map(h=>`<div class="hk card"><h3>${h[0]}</h3><span class="small">${h[1]}</span><ul>${h[2].map(l=>`<li>“${l[0]}”${l[1]?`<i>${l[1]}</i>`:''}</li>`).join('')}</ul></div>`).join('');
+
+const fmt=[
+['Problem → fix','Spoken hook naming the pain, face to camera','Show the moment: tight skin after the shower, puffy eyes in the mirror','The product in use: 001 → 002 → 003, or patches on','How it feels now + the offer','Training Guy, Winter Guy, New Dad'],
+['Before my coffee','“This is my whole routine” while the kettle boils','Quick cuts of each step with timestamps','Patches on while making coffee; show they stay put','“90 seconds. That\'s it.” + link','No-Fuss Professional, Early Riser'],
+['Honest skeptic','“I didn\'t think these would do anything”','What he tried before and why it failed','First use, honest reaction','What it does and doesn\'t do + 30-day returns','Skeptic'],
+['Partner POV','She speaks: “He kept stealing my moisturizer”','Why she picked REYAL','Unboxing and his first try','His real reaction + gift offer','Partner Buyer'],
+['Day in the life','5:00, alarm, dark','Gym, then the gym shower with the body wash','Patches, the kit, out the door','The 9am meeting looking fresh + product shot','Training Guy, Frequent Flyer'],
+['Us vs them','Holds up a bar of soap: “This is what I used”','Tight, dry skin close-up','Face Wash 001 lather, serum, moisturizer','“Not going back” + offer','Trades Guy, first-time skincare']];
+const cols=['0–3 s','3–10 s','10–20 s','20–30 s'];
+$('fmt').innerHTML=`<div class="row h"><div>Format</div>${cols.map(c=>`<div>${c}</div>`).join('')}</div>`+fmt.map(f=>`<div class="row"><div><b>${f[0]}</b><span>Best for ${f[5]}</span></div>${cols.map((c,i)=>`<div data-l="${c}">${f[i+1]}</div>`).join('')}</div>`).join('');
+const chips=[['Yapper','talking to camera, one take'],['Greenscreen','you over a product page or a review'],['Unboxing','first look at the kit'],['Product demo','close-ups of each step'],['Voiceover','B-roll with your voice'],['Comment reply','answer a real question'],['What\'s in my bag','carry-on or gym bag'],['Skit','two people, one joke']];
+$('chips').innerHTML=chips.map(c=>`<span><b>${c[0]}</b>${c[1]}</span>`).join('');
+
+const say=[
+'REYAL is performance skincare for men, made in Canada. Vegan, cruelty-free, no parabens, phthalates, BHA or BHT.',
+'The Essential Skincare Kit is three numbered steps: Face Wash 001, Serum 002, Moisturizer 003. About 90 seconds, morning and night.',
+'Face Wash 001 has dragon\'s blood, vitamin E and caffeine. Serum 002 has hyaluronic acid and vitamin C. Moisturizer 003 has hyaluronic acid and ceramides, and isn\'t greasy.',
+'Eye patches: black hydrogel with caffeine, hyaluronic acid and vitamin C. 10–15 minutes after moisturizer. They help reduce the appearance of puffiness and help you look refreshed.',
+'Body wash: 500 mL pump, Scent 01 (cedar, grapefruit, shiso, mint), caffeine, vitamin E, dragon\'s blood, micro-exfoliants and a subtle cooling finish that feels refreshing.',
+'30-day returns, even if opened or used. Made with athletes in mind.'];
+const dont=[
+'Removes, fixes or gets rid of dark circles. Patches are a short-term refresh for puffiness, nothing more.',
+'Treats or prevents acne, breakouts, razor bumps or any skin condition.',
+'Anti-aging, wrinkle-reducing or "takes years off."',
+'Caffeine "energizes" you or wakes you up. Say it feels refreshing.',
+'"Award-winning," "clinically proven" or "trusted by 10,000+ men," unless your brief gives you that line.',
+'Star ratings or review counts on screen.',
+'Results you didn\'t get, or other people\'s reviews read as your own.',
+'Anything that puts down his face or body. Name the problem, don\'t shame him.'];
+$('say').innerHTML=say.map(s=>`<li>${s}</li>`).join('');
+$('dont').innerHTML=dont.map(s=>`<li>${s}</li>`).join('');
+
+const check=[
+['Film vertically','9:16, 1080p or 4K, 30fps, HDR off. Wipe the lens.'],
+['Light your face from the front','Window light or a soft lamp. Bathrooms are dark: open the door, turn every light on.'],
+['Clean audio','No TV, music, fan or shower running while you talk. Leave a second of silence before and after each take.'],
+['Show the numbers','Get the [001] [002] [003] labels and the black patches clearly in frame at least once.'],
+['Leave room to edit','Hold each product shot for 3 seconds. Pause before and after each line.'],
+['Three hooks','Record three different hook types for the same video.'],
+['Clean version saved','No music, captions, filters or watermarks.'],
+['Claims checked','Nothing from the "don\'t say" list, in words, on screen or in your caption.'],
+['Disclosure ready','Paid or gifted partnership said in the video and labelled in the caption.']];
+const KEY='reyal-brief-check-v1';
+let done={};try{done=JSON.parse(localStorage.getItem(KEY))||{}}catch(e){}
+function drawCheck(){
+  $('check').innerHTML=check.map((c,i)=>`<label for="ck${i}"><input type="checkbox" id="ck${i}" ${done[i]?'checked':''}><div><b>${c[0]}</b><span>${c[1]}</span></div></label>`).join('');
+  prog();
+}
+function prog(){const n=Object.values(done).filter(Boolean).length;$('prog').textContent=n===check.length?'All set. Go film.':`${n} of ${check.length} ready`}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(done))}catch(e){}}
+$('check').addEventListener('change',e=>{const i=e.target.id.slice(2);done[i]=e.target.checked;save();prog()});
+$('reset').addEventListener('click',()=>{done={};save();drawCheck()});
+drawCheck();
+
+/* resources */
+const personas=[
+['Training Guy','Gym 4–5x a week','Showers at the gym with the wall soap. Recovers his legs, ignores his face.','“Clean, not stripped.” “After a workout.”','Kit, body wash'],
+['No-Fuss Professional','Desk job, lots of calls','Looks tired even when he isn\'t. Wants to look like he has it together without it being a thing.','“Look like I have my life together.”','Eye patches, kit'],
+['New Dad','Up at 3, meeting at 9','Running on broken sleep. Has tried cold spoons.','“Look more awake in the mornings.”','Eye patches'],
+['Trades Guy','Ten hours on site','Sweat and grime all day. Uses whatever soap is there.','“Not a 98-step routine.”','Kit, Intro Kit'],
+['Screen Grinder','12 hours on a laptop','Screen eyes, cold brew, five hours of sleep.','“Grind hard, don\'t look it.”','Eye patches'],
+['Canadian Winter Guy','−20° and dry heat','Face feels tight after every shower, every winter.','“Harsh winter.” “Not greasy.”','Kit'],
+['Scent Guy','Cares how he smells','Body wash smell is gone by 9am. Doesn\'t want cologne every day.','“Smell good without cologne.”','Body wash'],
+['Skeptic','Tried it all before','Bought patches that promised and didn\'t deliver. Expects marketing.','“Not magic, but definitely better.”','Eye patches + returns'],
+['Partner Buyer','Buying for him','He steals her moisturizer and uses things in the wrong order.','“A routine he won\'t mess up.”','Kit, gift sets']];
+$('personas').innerHTML=personas.map(p=>`<div class="card persona"><h3>${p[0]}<span>${p[1]}</span></h3><dl><dt>His life</dt><dd>${p[2]}</dd><dt>His words</dt><dd>${p[3]}</dd><dt>Lead with</dt><dd>${p[4]}</dd></dl></div>`).join('');
+
+const goodOpen=['“If your face feels tight after you shower, that\'s not clean. That\'s dry.”','“New-dad face. Here\'s the 15-minute fix.”','“Your body wash smell is gone by 9am.”','“−20° outside. Your face feels it too.”'];
+const badOpen=['“Hey guys, today I\'m trying REYAL!”','“This is the best skincare brand for men.”','“REYAL just launched this amazing kit.”','“Your skin looks awful and here\'s why.”'];
+$('goodOpen').innerHTML=goodOpen.map(s=>`<li>${s}</li>`).join('');
+$('badOpen').innerHTML=badOpen.map(s=>`<li>${s}</li>`).join('');
+
+const prods=[
+['[001] [002] [003]','Essential Skincare Kit','$160 CAD · face wash 250 mL, serum 75 mL, moisturizer 75 mL','The whole routine in three numbered bottles: 90 seconds, no guessing.',
+ [['Numbered 001 → 002 → 003','He never wonders what goes first','In control, not confused'],
+  ['90 seconds, morning and night','Fits before the coffee\'s ready','It actually sticks'],
+  ['Face Wash 001: dragon\'s blood, vitamin E, caffeine','Clears sweat, oil and buildup','Clean, not stripped or tight'],
+  ['Serum 002: hyaluronic acid + vitamin C','Hydrated, brighter-looking skin','Looks awake, not dull'],
+  ['Moisturizer 003: hyaluronic acid + ceramides','Hydration without the shine','No grease on the 9am call']],
+ 'A line to make your own: “Three bottles. They\'re numbered. I literally can\'t get it wrong.”','Never say anti-aging, or anything about acne or breakouts.'],
+['Eye patches','Recovery Eye Patches','$22 CAD for 6 pairs · $66 for 18 pairs','15 minutes to look like you slept.',
+ [['Black hydrogel','Stays put while he gets ready; made for guys','Not wearing “her” product'],
+  ['Caffeine + hyaluronic acid + vitamin C','Less puffy-looking, hydrated under-eyes','Looks rested for the 9am'],
+  ['10–15 minutes after moisturizer','Fits into coffee time','Zero effort']],
+ 'A line to make your own: “Patches on, kettle on. By the time I\'ve had my coffee, I look like I slept.”','Never promise to remove dark circles. Set honest expectations: it\'s a quick refresh.'],
+['Body wash','Cleansing Body Wash','$34 CAD · 500 mL pump','A real scent and a cooling finish. Made in Canada.',
+ [['Scent 01: cedar, grapefruit, shiso, mint','Smells good, not like cheap cologne','Gets noticed'],
+  ['Caffeine, vitamin E, dragon\'s blood, micro-exfoliants','Lifts sweat and daily buildup','Actually clean after the gym'],
+  ['Subtle cooling finish','Feels refreshing','Wakes up the morning shower']],
+ 'A line to make your own: “It\'s got this cooling thing. My 6am shower is actually the best part of the morning now.”','Never say caffeine energizes you. Talk about scent lasting only if it did for you.']];
+$('prods').innerHTML=prods.map(p=>`<div class="prod"><div class="hd"><span class="num">${p[0]}</span><h3>${p[1]}</h3><span class="small">${p[2]}</span><p class="usp">${p[3]}</p><blockquote>${p[5].replace('A line to make your own: ','')}</blockquote><span class="small">A line to make your own</span></div><div><div class="ladder"><div class="r h"><div>What it is</div><div>What it does for him</div><div>How he feels</div></div>${p[4].map(r=>`<div class="r">${r.map(c=>`<div>${c}</div>`).join('')}</div>`).join('')}</div><p class="watch">${p[6]}</p></div></div>`).join('');
+
+const words=[
+['Trigger words',['tired-looking','puffy','eye bags','late nights, early mornings','staring at screens','sweat and grime','after a workout','harsh winter','not greasy','lathers well','compliments','Canadian made']],
+['What he tried before',['bar soap on my face','3-in-1 drugstore body wash','my girlfriend\'s products','frozen spoons','more coffee','patches that promised and didn\'t deliver','pricier stuff that didn\'t work']],
+['What he wants',['stick to a routine','look more awake in the mornings','clean but not stripped','smell good without cologne','look like I have my life together','take care of myself without it being a thing']]];
+$('words').innerHTML=words.map(w=>`<div class="card"><h3>${w[0]}</h3><div>${w[1].map(x=>`<span>${x}</span>`).join('')}</div></div>`).join('');
+
+const obj=[
+['“Skincare is too complicated / not for me.”','Three numbered steps, 90 seconds. Show the clock.'],
+['“Good marketing, unremarkable product.”','Be honest about what it does and doesn\'t do, then point to the 30-day returns, even opened.'],
+['“Nothing happened to my dark circles.”','Don\'t promise dark circles. Talk about puffiness and looking refreshed in 15 minutes.'],
+['“$22 for 6 pairs is a lot.”','Talk cost per use, or the bigger pack.'],
+['“A drugstore set is cheaper.”','Full sizes, made in Canada, and it\'s the routine he\'ll actually stick to.'],
+['“I\'ll just use bar soap.”','Show the tight, dry skin after. That\'s the difference.']];
+$('obj').innerHTML=obj.map(o=>`<div class="r"><div>${o[0]}</div><div>${o[1]}</div></div>`).join('');
+
+const quotes=[
+['Seriously the best men\'s facecare regimen I\'ve ever purchased','Essential Skincare Kit, verified buyer'],
+['Made it a lot easier to stick to a skincare routine… moisturizer isn\'t greasy','Essential Skincare Kit, verified buyer'],
+['Love this body wash, especially after a workout','Body wash, verified buyer'],
+['Leaves you feeling clean, not dried out and smelling amazing','Body wash, verified buyer'],
+['My eyes look way less tired and puffy','Eye patches, verified buyer'],
+['Stay in place while I\'m getting ready','Eye patches, verified buyer']];
+$('quotes').innerHTML=quotes.map(q=>`<figure><blockquote>“${q[0]}”</blockquote><figcaption>${q[1]} on Amazon.ca</figcaption></figure>`).join('');
+
+const offers=[['15% off','first order with email sign-up'],['Free shipping','on orders over $50'],['Free gift','on orders over $75'],['30-day returns','even if opened or used'],['Subscribe & save','15% off repeat deliveries']];
+$('offers').innerHTML=offers.map(o=>`<div><b>${o[0]}</b><span>${o[1]}</span></div>`).join('');
+
+/* routing */
+const brief=$('v-brief'),res=$('v-res');
+function route(){
+  const h=location.hash.slice(1);
+  const isRes=h==='resources'||h.startsWith('r-');
+  brief.hidden=isRes;res.hidden=!isRes;
+  $('t-brief').toggleAttribute('aria-current',!isRes);$('t-res').toggleAttribute('aria-current',isRes);
+  $('t-brief').setAttribute('aria-current',isRes?'false':'page');$('t-res').setAttribute('aria-current',isRes?'page':'false');
+  const el=h&&h!=='resources'&&h!=='brief'?$(h):null;
+  if(el)el.scrollIntoView();else window.scrollTo(0,0);
+}
+window.addEventListener('hashchange',route);
+route();
+}
+</script>
+</body>
+</html>
