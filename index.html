@@ -193,12 +193,14 @@ footer p{margin:0 0 4px}
 .guy-bd li{margin-bottom:8px}
 .guy .watch{font-size:14px;margin:10px 0 0;padding-top:10px;border-top:1px dashed var(--line)}
 .pb{list-style:none;padding:0;margin:20px 0}
-.pb li{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px 20px;padding:16px 0;border-bottom:1px solid var(--line);margin:0}
+.pb li{display:grid;grid-template-columns:132px minmax(0,1fr);gap:20px;align-items:start;padding:20px 0;border-bottom:1px solid var(--line);margin:0}
 .pb li:first-child{border-top:1px solid var(--line)}
-.pb h4{grid-column:1/-1;font:900 19px/1.2 var(--display);margin:0}
-.pb div{font-size:14.5px;line-height:1.5}
-@media(max-width:900px){.pb li{grid-template-columns:repeat(2,minmax(0,1fr))}}
-.pb div b{display:block;font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.06em;margin-bottom:2px}
+.pb-img{width:132px;aspect-ratio:1;object-fit:cover;border-radius:8px;background:#eeeeee;display:block}
+.pb h4{font:900 19px/1.2 var(--display);margin:0 0 10px}
+.pb-cols{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px 20px}
+.pb-cols div{font-size:14.5px;line-height:1.5}
+@media(max-width:900px){.pb-cols{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.pb-cols div b{display:block;font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.06em;margin-bottom:2px}
 @media(max-width:760px){
   body{font-size:16px}
   .top{padding:16px 0}.logo{font-size:24px}
@@ -213,7 +215,7 @@ footer p{margin:0 0 4px}
   .rtabs{display:grid;grid-template-columns:1fr 1fr}
   .rtabs button{border-radius:var(--r-sm);padding:10px 8px}
 }
-@media(max-width:560px){.pb li{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){.pb li{grid-template-columns:88px minmax(0,1fr);gap:14px}.pb-img{width:88px}.pb-cols{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:420px){.qual{grid-template-columns:minmax(0,1fr)}}
 @media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
 </style>
@@ -728,13 +730,13 @@ footer p{margin:0 0 4px}
   document.getElementById('guys').innerHTML=guys.map(g=>`<article class="guy"><div class="guy-hd"><h3>${g[0]}</h3><span>${g[1]}</span></div><div class="guy-bd"><p>${g[2]}</p><ul>${g[3].map(h=>`<li>${h}</li>`).join('')}</ul>${g[4]?`<p class="watch"><b>Watch out:</b> ${g[4]}</p>`:''}</div></article>`).join('');
 
   const pb=[
-    ['Essential Skincare Kit','The 3-step face routine (cleanse, serum, moisturize) in about 90 seconds a day, with antioxidants, vitamin E, dragon’s blood and tiger grass.','Decision fatigue, multi-bottle clutter, and skipping skincare because routines feel slow or complicated.','Staring at a crowded sink or half-used bottles, feeling overwhelmed by multi-step routines, or skipping skincare altogether when mornings get rushed.','Buying 5–6 separate products at once, copying complicated routines that only last a week, or giving up and using nothing.'],
-    ['Recovery Eye Patches','Hydrogel patches with hyaluronic acid, caffeine and vitamin C, worn for 10–15 minutes.','Tired-looking under-eyes, puffiness, and morning or post-grind fatigue.','Waking up with puffy, heavy-looking eyes, or looking wiped out after late nights, travel, or long blocks of screen or training time.','Splashing cold water on your face, relying on extra coffee to mask a tired look, or ignoring under-eyes until photos or big days call it out.'],
-    ['Cleansing Face Wash [001]','Step 1: cleanses away daily buildup and preps skin without overcomplicating things.','Sweat, grime, and harsh or random washes that leave skin feeling off.','Sweat, oil and daily buildup sitting on your skin after workouts or long days, or tight, stripped skin after washing.','Using body wash or bar soap on your face, washing aggressively with harsh scrubs, or skipping a wash when you’re tired.'],
-    ['Performance Serum [002]','Step 2: made for tired or dull-looking skin and to support skin health.','Dullness, a tired or uneven look, and skipping serums because they feel fussy.','Skin looking flat, dull or worn down even when you’re doing the basics, or feeling like serums are sticky, slow or meant for someone else.','Trying random “miracle” bottles without a clear step in the routine, or skipping targeted care because it felt fussy.'],
-    ['Performance Moisturizer [003]','Step 3: hyaluronic acid to maintain hydration and support the skin barrier.','Dryness, tightness, and wear from training, travel or everyday exposure.','Dry, tight or flaky patches, especially in dry weather, air-conditioned or heated rooms, or after a workout, without wanting a heavy or greasy feel.','Thick, greasy creams that sit on top of the skin, or skipping moisturizer completely because it felt slick or heavy.'],
-    ['Cleansing Body Wash','A daily body cleanser in Scent 01 (cedar, grapefruit, shiso) that removes sweat and buildup while keeping skin comfortable. Travel size too.','Post-workout sweat, friction, and dry or tight skin after showering.','Feeling sweaty, grimy or dried out after training or long shifts, or grabbing a generic bottle that leaves skin tight or overly perfumed.','Whatever body wash is lying around, or cheap 2-in-1 and 3-in-1 washes that dry out skin and get tossed in the back of the shower.']];
-  document.getElementById('pb').innerHTML=pb.map(x=>`<li><h4>${x[0]}</h4><div><b>Benefit</b>${x[1]}</div><div><b>Solves</b>${x[2]}</div><div><b>Pain points</b>${x[3]}</div><div><b>Past solutions</b>${x[4]}</div></li>`).join('');
+    ['Essential Skincare Kit','img/essential-kit.png','The 3-step face routine (cleanse, serum, moisturize) in about 90 seconds a day, with antioxidants, vitamin E, dragon’s blood and tiger grass.','Decision fatigue, multi-bottle clutter, and skipping skincare because routines feel slow or complicated.','Staring at a crowded sink or half-used bottles, feeling overwhelmed by multi-step routines, or skipping skincare altogether when mornings get rushed.','Buying 5–6 separate products at once, copying complicated routines that only last a week, or giving up and using nothing.'],
+    ['Recovery Eye Patches','img/eye-patches.png','Hydrogel patches with hyaluronic acid, caffeine and vitamin C, worn for 10–15 minutes.','Tired-looking under-eyes, puffiness, and morning or post-grind fatigue.','Waking up with puffy, heavy-looking eyes, or looking wiped out after late nights, travel, or long blocks of screen or training time.','Splashing cold water on your face, relying on extra coffee to mask a tired look, or ignoring under-eyes until photos or big days call it out.'],
+    ['Cleansing Face Wash [001]','img/face-wash.png','Step 1: cleanses away daily buildup and preps skin without overcomplicating things.','Sweat, grime, and harsh or random washes that leave skin feeling off.','Sweat, oil and daily buildup sitting on your skin after workouts or long days, or tight, stripped skin after washing.','Using body wash or bar soap on your face, washing aggressively with harsh scrubs, or skipping a wash when you’re tired.'],
+    ['Performance Serum [002]','img/serum.png','Step 2: made for tired or dull-looking skin and to support skin health.','Dullness, a tired or uneven look, and skipping serums because they feel fussy.','Skin looking flat, dull or worn down even when you’re doing the basics, or feeling like serums are sticky, slow or meant for someone else.','Trying random “miracle” bottles without a clear step in the routine, or skipping targeted care because it felt fussy.'],
+    ['Performance Moisturizer [003]','img/moisturizer.png','Step 3: hyaluronic acid to maintain hydration and support the skin barrier.','Dryness, tightness, and wear from training, travel or everyday exposure.','Dry, tight or flaky patches, especially in dry weather, air-conditioned or heated rooms, or after a workout, without wanting a heavy or greasy feel.','Thick, greasy creams that sit on top of the skin, or skipping moisturizer completely because it felt slick or heavy.'],
+    ['Cleansing Body Wash','img/body-wash.png','A daily body cleanser in Scent 01 (cedar, grapefruit, shiso) that removes sweat and buildup while keeping skin comfortable. Travel size too.','Post-workout sweat, friction, and dry or tight skin after showering.','Feeling sweaty, grimy or dried out after training or long shifts, or grabbing a generic bottle that leaves skin tight or overly perfumed.','Whatever body wash is lying around, or cheap 2-in-1 and 3-in-1 washes that dry out skin and get tossed in the back of the shower.']];
+  document.getElementById('pb').innerHTML=pb.map(x=>`<li><img class="pb-img" src="${x[1]}" alt="REYAL ${x[0]}" width="132" height="132" loading="lazy"><div class="pb-body"><h4>${x[0]}</h4><div class="pb-cols"><div><b>Benefit</b>${x[2]}</div><div><b>Solves</b>${x[3]}</div><div><b>Pain points</b>${x[4]}</div><div><b>Past solutions</b>${x[5]}</div></div></div></li>`).join('');
   const ptabs=[...document.querySelectorAll('.ptabs [role=tab]')];
   const rtabs=[...document.querySelectorAll('.rtabs [role=tab]')];
   const panels=[...document.querySelectorAll('.rpanel')];
