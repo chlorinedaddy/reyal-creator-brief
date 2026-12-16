@@ -172,10 +172,18 @@ footer p{margin:0 0 4px}
 .wsw>div{border:1px solid var(--line);border-radius:var(--r-card);padding:18px}
 .wsw>div:last-child{background:var(--cream)}
 .wsw p{margin:6px 0 0}
-.prodinfo dt{font:900 21px/1.2 var(--display);margin:28px 0 6px}
-.prodinfo dd{margin:0;padding-bottom:18px;border-bottom:1px solid var(--line)}
-.prodinfo dd p{margin:6px 0}
+.pfilter{display:flex;flex-wrap:wrap;gap:8px;margin:24px 0 8px}
+.pfilter button{font-size:14px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;min-height:44px;padding:8px 18px;border:1px solid var(--line);border-radius:var(--pill);background:transparent;color:var(--ink);cursor:pointer}
+.pfilter button[aria-pressed=true]{background:var(--ink);color:var(--paper)}
+.pcount{font-size:14px;color:var(--mut);margin:8px 0 0}
+.prodinfo{list-style:none;padding:0;margin:12px 0 32px}
+.prodinfo li{display:grid;grid-template-columns:120px minmax(0,1fr);gap:20px;align-items:start;padding:22px 0;border-bottom:1px solid var(--line);margin:0}
+.prodinfo li[hidden]{display:none}
+.pi-img{width:120px;aspect-ratio:1;object-fit:cover;border-radius:8px;background:#eeeeee;display:block}
+.prodinfo h3{font:900 21px/1.2 var(--display);margin:0 0 6px}
+.prodinfo p{margin:6px 0}
 .prodinfo .meta{font-size:15px;color:var(--mut)}
+@media(max-width:560px){.prodinfo li{grid-template-columns:80px minmax(0,1fr);gap:14px}.pi-img{width:80px}}
 .next{display:inline-flex;align-items:center;gap:8px;margin-top:28px;min-height:48px;padding:10px 18px;border:1px solid var(--line);border-radius:var(--pill);background:var(--paper);font-weight:800}
 .next::after{content:"→"}
 
@@ -677,28 +685,33 @@ footer p{margin:0 0 4px}
       <section class="rpanel" data-panel="product" hidden>
         <div class="sh"><span class="eyebrow">Product reference</span><h2>Product Information</h2></div>
         <p style="margin-top:24px">What’s in each product, its size and how to use it. Use the Claims resource for video wording: a fact here isn’t automatically a claim you can make.</p>
-        <dl class="prodinfo">
-          <dt>Essential Skincare Kit</dt>
-          <dd><p class="meta">$160 CAD · Face Wash 001 250 mL, Serum 002 75 mL, Moisturizer 003 75 mL · antioxidants, vitamin E, dragon’s blood, tiger grass</p><p>Cleanse, serum, moisturize: three numbered steps in about 90 seconds, morning and night. Made for decision fatigue, multi-bottle clutter and skipping skincare because routines feel slow or complicated.</p></dd>
-          <dt>Cleansing Face Wash 001</dt>
-          <dd><p class="meta">Dragon’s blood, vitamin E, caffeine</p><p>Step one. Cleanses away daily buildup and preps skin without overcomplicating things. Made for sweat, grime and harsh or random washes that leave skin feeling off.</p></dd>
-          <dt>Performance Serum 002</dt>
-          <dd><p class="meta">Hyaluronic acid, vitamin C</p><p>Step two. Made for tired or dull-looking skin and to support skin health. For dullness, an uneven or tired look, and guys who skip serums because they feel fussy.</p></dd>
-          <dt>Performance Moisturizer 003</dt>
-          <dd><p class="meta">Hyaluronic acid</p><p>Step three. Maintains hydration and supports the skin barrier. Made for dryness, tightness and wear from training, travel and everyday exposure.</p></dd>
-          <dt>Recovery Eye Patches</dt>
-          <dd><p class="meta">$22 CAD for 6 pairs · $66 CAD for 18 pairs · black hydrogel with caffeine, hyaluronic acid, vitamin C</p><p>Wear for 10–15 minutes after moisturizer. They stay put while you get ready. Made for tired-looking under-eyes, puffiness and morning or post-grind fatigue: a short-term refresh, not a fix for dark circles.</p></dd>
-          <dt>Cleansing Body Wash</dt>
-          <dd><p class="meta">$34 CAD · 500 mL pump · travel size available · Scent 01: cedar, grapefruit, shiso</p><p>A daily body cleanser that removes sweat and daily buildup while keeping skin comfortable. Made for post-workout sweat, friction and skin that feels dry or tight after showering.</p></dd>
-          <dt>Intro Skincare Kit</dt>
-          <dd><p class="meta">$60 CAD · face wash + moisturizer</p><p>The two-step starting point, if your brief assigns it.</p></dd>
-        </dl>
+        <div class="pfilter" role="group" aria-label="Filter products">
+          <button type="button" aria-pressed="true" data-f="all">All</button>
+          <button type="button" aria-pressed="false" data-f="hair">Hair</button>
+          <button type="button" aria-pressed="false" data-f="face">Face</button>
+          <button type="button" aria-pressed="false" data-f="body">Body</button>
+          <button type="button" aria-pressed="false" data-f="sets">Sets</button>
+        </div>
+        <p class="pcount" aria-live="polite">Showing all 12 products</p>
+        <ul class="prodinfo" id="prodinfo">
+          <li data-cat="sets"><img class="pi-img" src="img/essential-kit.png" alt="REYAL Essential Skincare Kit" width="120" height="120" loading="lazy"><div><h3>Essential Skincare Kit</h3><p class="meta">$160 CAD · Face Wash 001 250 mL, Serum 002 75 mL, Moisturizer 003 75 mL · antioxidants, vitamin E, dragon’s blood, tiger grass</p><p>Cleanse, serum, moisturize: three numbered steps in about 90 seconds, morning and night. Made for decision fatigue, multi-bottle clutter and skipping skincare because routines feel slow or complicated.</p></div></li>
+          <li data-cat="face"><img class="pi-img" src="img/face-wash.png" alt="REYAL Cleansing Face Wash 001" width="120" height="120" loading="lazy"><div><h3>Cleansing Face Wash 001</h3><p class="meta">Dragon’s blood, vitamin E, caffeine</p><p>Step one. Cleanses away daily buildup and preps skin without overcomplicating things. Made for sweat, grime and harsh or random washes that leave skin feeling off.</p></div></li>
+          <li data-cat="face"><img class="pi-img" src="img/serum.png" alt="REYAL Performance Serum 002" width="120" height="120" loading="lazy"><div><h3>Performance Serum 002</h3><p class="meta">Hyaluronic acid, vitamin C</p><p>Step two. Made for tired or dull-looking skin and to support skin health. For dullness, an uneven or tired look, and guys who skip serums because they feel fussy.</p></div></li>
+          <li data-cat="face"><img class="pi-img" src="img/moisturizer.png" alt="REYAL Performance Moisturizer 003" width="120" height="120" loading="lazy"><div><h3>Performance Moisturizer 003</h3><p class="meta">Hyaluronic acid</p><p>Step three. Maintains hydration and supports the skin barrier. Made for dryness, tightness and wear from training, travel and everyday exposure.</p></div></li>
+          <li data-cat="face"><img class="pi-img" src="img/eye-patches.png" alt="REYAL Recovery Eye Patches" width="120" height="120" loading="lazy"><div><h3>Recovery Eye Patches</h3><p class="meta">$22 CAD for 6 pairs · $66 CAD for 18 pairs · black hydrogel with caffeine, hyaluronic acid, vitamin C</p><p>Wear for 10–15 minutes after moisturizer. They stay put while you get ready. Made for tired-looking under-eyes, puffiness and morning or post-grind fatigue: a short-term refresh, not a fix for dark circles.</p></div></li>
+          <li data-cat="body"><img class="pi-img" src="img/body-wash.png" alt="REYAL Cleansing Body Wash" width="120" height="120" loading="lazy"><div><h3>Cleansing Body Wash</h3><p class="meta">$34 CAD · 500 mL pump · travel size available · Scent 01: cedar, grapefruit, shiso</p><p>A daily body cleanser that removes sweat and daily buildup while keeping skin comfortable. Made for post-workout sweat, friction and skin that feels dry or tight after showering.</p></div></li>
+          <li data-cat="body"><img class="pi-img" src="img/lotion.png" alt="REYAL Hydrating Hand + Body Lotion" width="120" height="120" loading="lazy"><div><h3>Hydrating Hand + Body Lotion</h3><p class="meta">$42 CAD · 500 mL pump · travel size available · Scent 01: cedar, grapefruit, shiso</p><p>A lightweight lotion that absorbs quickly with a clean matte finish and a light cooling feel. Made for dry or tight skin without the heavy, greasy feel.</p></div></li>
+          <li data-cat="hair"><img class="pi-img" src="img/shampoo.png" alt="REYAL Thickening Shampoo" width="120" height="120" loading="lazy"><div><h3>Thickening Shampoo</h3><p class="meta">$44 CAD · 500 mL pump · travel size available · Scent 02: juniper berries, cedar</p><p>Gently cleanses hair and scalp and helps hair feel fuller. Made for hair that feels flat or heavy from daily washing, sweat and product buildup.</p></div></li>
+          <li data-cat="hair"><img class="pi-img" src="img/conditioner.png" alt="REYAL Softening Conditioner" width="120" height="120" loading="lazy"><div><h3>Softening Conditioner</h3><p class="meta">$54 CAD · 500 mL pump · travel size available · Scent 02: juniper berries, cedar</p><p>Restores moisture after cleansing and leaves hair softer and easier to manage, without heaviness. Made for hair that feels dry after frequent washing and training.</p></div></li>
+          <li data-cat="sets"><img class="pi-img" src="img/intro-kit.png" alt="REYAL Intro Skincare Kit" width="120" height="120" loading="lazy"><div><h3>Intro Skincare Kit</h3><p class="meta">$60 CAD · Face Wash 001 + Moisturizer 003</p><p>The two-step starting point: cleanse and hydrate in under a minute, if your brief assigns it.</p></div></li>
+          <li data-cat="sets"><img class="pi-img" src="img/body-routine.png" alt="REYAL Body Care Routine" width="120" height="120" loading="lazy"><div><h3>Body Care Routine</h3><p class="meta">$70 CAD · 500 mL Body Wash + 500 mL Hand + Body Lotion · Scent 01</p><p>Two steps: cleanse, then hydrate. Made for sweat, friction and skin that feels dry after showering.</p></div></li>
+          <li data-cat="sets"><img class="pi-img" src="img/hair-routine.png" alt="REYAL Hair Care Routine" width="120" height="120" loading="lazy"><div><h3>Hair Care Routine</h3><p class="meta">$90 CAD · 500 mL Shampoo + 500 mL Conditioner · Scent 02</p><p>Two steps: cleanse, then condition. Made for hair that feels flat, dry or hard to manage from training and daily washing.</p></div></li>
+        </ul>
         <h3>Also in the range</h3>
         <p>For reference. Keep your video on the product your brief assigns.</p>
         <ul class="kv">
-          <li><b>Hydrating Hand &amp; Body Lotion.</b> Scent 01, paired with the body wash as the body care routine.</li>
-          <li><b>Thickening Shampoo + Softening Conditioner.</b> Scent 02: juniper berries and cedar.</li>
-          <li><b>Travel sizes.</b> For gym bags and trips.</li>
+          <li><b>Travel sizes.</b> 30 mL body wash, lotion, shampoo and conditioner, for gym bags and trips.</li>
+          <li><b>Bigger routines.</b> The Face Care Routine, Shower Routine and Full Routine combine the products above.</li>
         </ul>
         <div class="note"><p>Prices are the standing prices as of December 2026. Use only the offer, price and link in your assigned brief, and check your pack for the full ingredient list, directions and warnings.</p></div>
       </section>
@@ -737,6 +750,15 @@ footer p{margin:0 0 4px}
     ['Performance Moisturizer [003]','img/moisturizer.png','Step 3: hyaluronic acid to maintain hydration and support the skin barrier.','Dryness, tightness, and wear from training, travel or everyday exposure.','Dry, tight or flaky patches, especially in dry weather, air-conditioned or heated rooms, or after a workout, without wanting a heavy or greasy feel.','Thick, greasy creams that sit on top of the skin, or skipping moisturizer completely because it felt slick or heavy.'],
     ['Cleansing Body Wash','img/body-wash.png','A daily body cleanser in Scent 01 (cedar, grapefruit, shiso) that removes sweat and buildup while keeping skin comfortable. Travel size too.','Post-workout sweat, friction, and dry or tight skin after showering.','Feeling sweaty, grimy or dried out after training or long shifts, or grabbing a generic bottle that leaves skin tight or overly perfumed.','Whatever body wash is lying around, or cheap 2-in-1 and 3-in-1 washes that dry out skin and get tossed in the back of the shower.']];
   document.getElementById('pb').innerHTML=pb.map(x=>`<li><img class="pb-img" src="${x[1]}" alt="REYAL ${x[0]}" width="132" height="132" loading="lazy"><div class="pb-body"><h4>${x[0]}</h4><div class="pb-cols"><div><b>Benefit</b>${x[2]}</div><div><b>Solves</b>${x[3]}</div><div><b>Pain points</b>${x[4]}</div><div><b>Past solutions</b>${x[5]}</div></div></div></li>`).join('');
+  const pfBtns=[...document.querySelectorAll('.pfilter button')];
+  const pfItems=[...document.querySelectorAll('#prodinfo li')];
+  const pfNames={hair:'hair',face:'face',body:'body',sets:'set'};
+  pfBtns.forEach(b=>b.addEventListener('click',()=>{
+    const f=b.dataset.f;
+    pfBtns.forEach(x=>x.setAttribute('aria-pressed',x===b));
+    let n=0;pfItems.forEach(li=>{const on=f==='all'||li.dataset.cat===f;li.hidden=!on;if(on)n++});
+    document.querySelector('.pcount').textContent=f==='all'?`Showing all ${n} products`:`Showing ${n} ${pfNames[f]} product${n===1?'':'s'}`;
+  }));
   const ptabs=[...document.querySelectorAll('.ptabs [role=tab]')];
   const rtabs=[...document.querySelectorAll('.rtabs [role=tab]')];
   const panels=[...document.querySelectorAll('.rpanel')];
